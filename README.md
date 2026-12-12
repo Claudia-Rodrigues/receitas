@@ -1,4 +1,4 @@
-## Categorias de receitas
+# Receitas de Natal
 
 - Sobremesas
 - Sopas
