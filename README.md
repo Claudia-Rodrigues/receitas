@@ -9,4 +9,5 @@
 - Este projeto está a ser desenvolvido com Git e GitHub.
 
 
-Um conjunto de receitas simples.
+
+Receitas tradicionais para toda a família.
