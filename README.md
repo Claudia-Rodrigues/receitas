@@ -1,4 +1,4 @@
-## Categorias de receitas
+# Receitas da Avo
 
 - Sobremesas
 - Sopas
