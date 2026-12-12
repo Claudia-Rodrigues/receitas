@@ -9,4 +9,4 @@
 - Este projeto está a ser desenvolvido com Git e GitHub.
 
 
-Nova receita em preparação!
+Receitas tradicionais para toda a família.
