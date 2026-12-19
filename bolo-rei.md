@@ -24,20 +24,10 @@ Frutos secos
 
 Uma pitada de sal
 
-Preparação
+## Preparação
 
-Dissolver o fermento no leite morno.
-
-Misturar a farinha, o açúcar, os ovos, a manteiga e as raspas dos citrinos.
-
-Juntar o fermento e amassar até obter uma massa homogénea.
-
-Deixar levedar até duplicar de volume.
-
-Incorporar as frutas cristalizadas e os frutos secos.
-
-Moldar em forma de coroa.
-
-Deixar levedar novamente.
-
-Levar ao forno até ficar dourado.
+1. Dissolver o fermento no leite morno.
+2. Misturar a farinha, o açúcar, os ovos e a manteiga.
+3. Amassar até obter uma massa homogénea.
+4. Deixar levedar até duplicar de volume.
+...
