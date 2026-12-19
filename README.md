@@ -11,3 +11,7 @@
 
 
 Receitas tradicionais para toda a família.
+
+## Livro de Receitas
+
+Projeto colaborativo de partilha de receitas.
